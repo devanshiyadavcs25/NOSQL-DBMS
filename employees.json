@@ -1,0 +1,50 @@
+[
+  {
+    "EmpId": 10,
+    "Name": "Rahul",
+    "Dept": "IT",
+    "Age": 25,
+    "Salary": 65000,
+    "Email_Id": "newrahul@gmail.com"
+  },
+  {
+    "EmpId": 11,
+    "Name": "FEM",
+    "Dept": "HR",
+    "Age": 30,
+    "Salary": 45000,
+    "Email_Id": "abc@gmail.com"
+  },
+  {
+    "EmpId": 12,
+    "Name": "Priya",
+    "Dept": "IT",
+    "Age": 28,
+    "Salary": 80000,
+    "Email_Id": "priya@gmail.com"
+  },
+  {
+    "EmpId": 13,
+    "Name": "Amit",
+    "Dept": "Finance",
+    "Age": 35,
+    "Salary": 55000,
+    "Email_Id": "amit@gmail.com"
+  },
+  {
+    "EmpId": 14,
+    "Name": "Sneha",
+    "Dept": "HR",
+    "Age": 32,
+    "Salary": 52000,
+    "Email_Id": "sneha@gmail.com"
+  },
+  {
+    "EmpId": 15,
+    "Name": "Kiran",
+    "Dept": "IT",
+    "Age": 27,
+    "Salary": 33000,
+    "Email_Id": "kiran@gmail.com"
+  }
+]

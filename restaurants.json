@@ -1,0 +1,212 @@
+[
+  {
+    "restaurant_id": "R001",
+    "name": "ABC Restaurant",
+    "borough": "Bronx",
+    "cuisine": "Bakery",
+    "address": {
+      "building": "1001",
+      "street": "Morris Park Ave",
+      "zipcode": "10462"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 2
+      },
+      {
+        "grade": "A",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R002",
+    "name": "Food Palace",
+    "borough": "Brooklyn",
+    "cuisine": "Italian",
+    "address": {
+      "building": "2001",
+      "street": "Main Street",
+      "zipcode": "10012"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 8
+      },
+      {
+        "grade": "B",
+        "score": 15
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R003",
+    "name": "Spicy Hub",
+    "borough": "Queens",
+    "cuisine": "Indian",
+    "address": {
+      "building": "3001",
+      "street": "Park Avenue",
+      "zipcode": "11372"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 5
+      },
+      {
+        "grade": "A",
+        "score": 9
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R004",
+    "name": "Pizza Corner",
+    "borough": "Manhattan",
+    "cuisine": "Pizza",
+    "address": {
+      "building": "4001",
+      "street": "Broadway",
+      "zipcode": "10025"
+    },
+    "grades": [
+      {
+        "grade": "B",
+        "score": 12
+      },
+      {
+        "grade": "A",
+        "score": 7
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R005",
+    "name": "Green Garden",
+    "borough": "Bronx",
+    "cuisine": "Vegetarian",
+    "address": {
+      "building": "5001",
+      "street": "Lake Road",
+      "zipcode": "10451"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 4
+      },
+      {
+        "grade": "A",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R006",
+    "name": "Chinese Delight",
+    "borough": "Queens",
+    "cuisine": "Chinese",
+    "address": {
+      "building": "6001",
+      "street": "Hill Road",
+      "zipcode": "11354"
+    },
+    "grades": [
+      {
+        "grade": "B",
+        "score": 18
+      },
+      {
+        "grade": "A",
+        "score": 10
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R007",
+    "name": "Burger Point",
+    "borough": "Brooklyn",
+    "cuisine": "American",
+    "address": {
+      "building": "7001",
+      "street": "King Street",
+      "zipcode": "11201"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 3
+      },
+      {
+        "grade": "A",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R008",
+    "name": "Tasty Treats",
+    "borough": "Manhattan",
+    "cuisine": "Bakery",
+    "address": {
+      "building": "8001",
+      "street": "Wall Street",
+      "zipcode": "10005"
+    },
+    "grades": [
+      {
+        "grade": "B",
+        "score": 14
+      },
+      {
+        "grade": "A",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R009",
+    "name": "Royal Kitchen",
+    "borough": "Bronx",
+    "cuisine": "Indian",
+    "address": {
+      "building": "9001",
+      "street": "River Road",
+      "zipcode": "10452"
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "score": 6
+      },
+      {
+        "grade": "A",
+        "score": 9
+      }
+    ]
+  },
+  {
+    "restaurant_id": "R010",
+    "name": "Sea Food House",
+    "borough": "Queens",
+    "cuisine": "Seafood",
+    "address": {
+      "building": "1010",
+      "street": "Ocean Avenue",
+      "zipcode": "11004"
+    },
+    "grades": [
+      {
+        "grade": "B",
+        "score": 20
+      },
+      {
+        "grade": "A",
+        "score": 7
+      }
+    ]
+  }
+]

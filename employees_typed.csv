@@ -1,0 +1,7 @@
+EmpId.int32(),Name.string(),Dept.string(),Age.int32(),Salary.int32(),Email_Id.string()
+10,Rahul,IT,25,65000,newrahul@gmail.com
+11,FEM,HR,30,45000,abc@gmail.com
+12,Priya,IT,28,80000,priya@gmail.com
+13,Amit,Finance,35,55000,amit@gmail.com
+14,Sneha,HR,32,52000,sneha@gmail.com
+15,Kiran,IT,27,33000,kiran@gmail.com
